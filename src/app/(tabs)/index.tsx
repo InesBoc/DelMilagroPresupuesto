@@ -15,6 +15,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useFocusEffect } from 'expo-router';
 import { collection, getDocs, orderBy, query } from 'firebase/firestore';
 import { db } from '../../config/firebase';
+import { LAB_CONFIG } from '../../config/labConfig';
 
 interface ObraSocial {
   id: string;
@@ -43,6 +44,16 @@ const formatPesos = (valor: number) =>
     currency: 'ARS',
     minimumFractionDigits: 2,
   }).format(valor);
+
+const redondearCentenas = (valor: number) => Math.round(valor / 100) * 100;
+
+const formatPesosCentenas = (valor: number) =>
+  new Intl.NumberFormat('es-AR', {
+    style: 'currency',
+    currency: 'ARS',
+    minimumFractionDigits: 0,
+    maximumFractionDigits: 0,
+  }).format(redondearCentenas(valor));
 
 export default function FacturacionScreen() {
   const codigoInputRef = useRef<ComponentRef<typeof TextInput>>(null);
@@ -197,12 +208,12 @@ export default function FacturacionScreen() {
       .join('\n');
 
     const mensaje = [
-      '*Laboratorio del Milagro*',
-      'Presupuesto de análisis solicitado',
+      `*${LAB_CONFIG.nombre}*`,
+      LAB_CONFIG.subtitulo,
       '',
       listaAnalisis,
       '',
-      `*TOTAL: ${formatPesos(totalPresupuesto)}*`,
+      `*TOTAL: ${formatPesosCentenas(totalPresupuesto)}*`,
     ].join('\n');
 
     try {

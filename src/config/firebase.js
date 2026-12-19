@@ -1,13 +1,13 @@
 import { initializeApp } from 'firebase/app';
 import { initializeFirestore } from 'firebase/firestore';
 const firebaseConfig = {
-  apiKey: "AIzaSyD2iwKxq0SGgX7yacKc5OgnW3F7hRDT3Ck",
-  authDomain: "lab-presupuesto.firebaseapp.com",
-  projectId: "lab-presupuesto",
-  storageBucket: "lab-presupuesto.firebasestorage.app",
-  messagingSenderId: "251313034665",
-  appId: "1:251313034665:web:b82e77ef2440051a7460b8"
-};;
+  apiKey: "AIzaSyAWYQqyVQ83wp4XItx6r39oyOH1J8fzN0o",
+  authDomain: "presupuesto-labtafi.firebaseapp.com",
+  projectId: "presupuesto-labtafi",
+  storageBucket: "presupuesto-labtafi.firebasestorage.app",
+  messagingSenderId: "507040522519",
+  appId: "1:507040522519:web:b32d331dad68b5dbef9752"
+};
 
 const app = initializeApp(firebaseConfig);
 

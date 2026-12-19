@@ -4,7 +4,7 @@
     "slug": "lab-presupuesto",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/lab-Tafi.png",
     "scheme": "labpresupuesto",
     "userInterfaceStyle": "automatic",
     "ios": {
@@ -14,15 +14,15 @@
       "package": "com.laboratoriodelmilagro.presupuesto",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/images/android-icon-foreground.png",
-        "backgroundImage": "./assets/images/android-icon-background.png",
-        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+        "foregroundImage": "./assets/images/lab-Tafi.png",
+        "backgroundImage": "./assets/images/lab-Tafi.png",
+        "monochromeImage": "./assets/images/lab-Tafi.png"
       },
       "predictiveBackGestureEnabled": false
     },
     "web": {
       "output": "server",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/images/lab-Tafi.png"
     },
     "plugins": [
       "expo-router",
